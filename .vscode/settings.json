@@ -1,0 +1,16 @@
+{
+    // keep existing global Copilot inline setting (if any)
+    "github.copilot.inlineSuggest.enable": false,
+
+    // map this specific file to plaintext so we can apply a language-scoped override
+    "files.associations": {
+        "**/javaScript/style.css": "plaintext",
+        "**/javaScript/index.html": "plaintext"
+    },
+
+    // disable inline suggestions (editor + Copilot) for the plaintext language only
+    "[plaintext]": {
+        "editor.inlineSuggest.enabled": false,
+        "github.copilot.inlineSuggest.enable": false
+    }
+}
